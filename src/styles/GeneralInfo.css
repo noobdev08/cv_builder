@@ -1,0 +1,100 @@
+.section-container {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+  padding: 20px;
+  transition: all 0.3s ease;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.section-header h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+/* Form Styles */
+.info-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.input-group label {
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: #666;
+}
+
+.input-group input {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+/* Buttons */
+.edit-btn,
+.save-btn {
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.edit-btn {
+  background: transparent;
+  border: 1px solid #007bff;
+  color: #007bff;
+  padding: 5px 15px;
+  border-radius: 4px;
+}
+
+.edit-btn:hover {
+  background: #007bff;
+  color: white;
+}
+
+.save-btn {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 4px;
+  margin-top: 10px;
+}
+
+.save-btn:hover {
+  background: #218838;
+}
+
+@media (max-width: 480px) {
+  .section-container {
+    padding: 15px; /* Slightly less padding to save space */
+  }
+
+  .input-group input {
+    font-size: 16px; /* Prevents iOS from zooming in on focus */
+    padding: 12px;   /* Larger tap target */
+  }
+
+  .section-header h3 {
+    font-size: 1rem;
+  }
+
+  .save-btn {
+    padding: 14px; /* Big easy-to-click button */
+  }
+}
