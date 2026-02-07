@@ -1,3 +1,9 @@
+/* Layout Containers */
+.app-wrapper {
+  display: flex;
+  flex-direction: column;
+}
+
 .content-container {
   display: flex;
   gap: 2rem;
@@ -8,7 +14,6 @@
 
 .editor {
   flex: 1;
-  /* Takes up half the space */
   display: flex;
   flex-direction: column;
   gap: 20px;
@@ -16,40 +21,93 @@
 
 .preview-container {
   flex: 1;
-  /* Takes up the other half */
   display: flex;
   justify-content: center;
+  align-items: flex-start;
 }
 
+/* CV Paper Styling */
 .cv-paper {
   width: 21cm;
   min-height: 29.7cm;
   background: white;
-  padding: 40px;
+  padding: 30px 50px;
   box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  font-family: 'Times New Roman', Times, serif;
 }
 
+/* CV Header */
+.cv-name {
+  text-align: center;
+  font-size: 2.2rem;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.cv-contact {
+  text-align: center;
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+}
+
+/* Section Styling */
+.cv-section-title {
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  margin: 20px 0 2px 0;
+  font-weight: bold;
+}
+
+hr {
+  border: 0;
+  border-top: 1.5px solid #000;
+  margin-bottom: 10px;
+}
+
+/* Row Logic: This pushes content to opposite sides */
+.cv-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 2px;
+}
+
+.school-name {
+  font-size: 1.1rem;
+}
+
+.location {
+  font-style: italic;
+  font-weight: 500;
+}
+
+.degree-title {
+  font-size: 1rem;
+}
+
+.date {
+  font-style: italic;
+}
+
+/* Mobile View */
 @media (max-width: 768px) {
   .content-container {
     flex-direction: column;
     padding: 10px;
-    gap: 0;
-  }
-
-  .editor {
-    margin-bottom: 20px;
-    flex: 0;
-  }
-
-  .preview-container {
-    padding: 0;
+    gap: 1rem;
   }
 
   .cv-paper {
     width: 100%;
-    min-height: auto;
     padding: 20px;
-    box-shadow: none;
-    border-top: 2px solid #eee;
+  }
+
+  .cv-row {
+    flex-wrap: wrap;
+    /* Keeps things on one line unless they collide */
+  }
+
+  .editor {
+    flex: 0;
   }
 }

@@ -18,3 +18,19 @@
   color: #333;
   margin: 0;
 }
+
+.sample-btn {
+  background-color: #6c5ce7; /* A nice purple */
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.sample-btn:hover {
+  background-color: #a29bfe;
+  transform: translateY(-2px);
+}
