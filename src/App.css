@@ -89,6 +89,33 @@ hr {
   font-style: italic;
 }
 
+.cv-experience-item {
+  margin-bottom: 15px;
+}
+
+.cv-description {
+  margin-top: 5px;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  text-align: justify;
+}
+
+.date {
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.cv-description ul {
+  margin: 5px 0 0 20px;
+  padding: 0;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.cv-description li {
+  margin-bottom: 4px;
+}
+
 /* Mobile View */
 @media (max-width: 768px) {
   .content-container {
